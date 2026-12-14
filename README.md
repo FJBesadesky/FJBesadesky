@@ -6,6 +6,14 @@
 
 Security executive with close to twenty years leading enterprise security programs, working across the full stack from architecture and configuration up to the board. I build security into how software is designed, built, and released so engineering teams ship without waiting on security.
 
+## Riskadvize Cyber
+
+Riskadvize is my cybersecurity practice, providing CISO-level security leadership with a focus on AI security, third-party risk, and bringing security, technology, and the business together into one operating structure.
+
+- **AI-assisted vendor and integration risk intake:** researches each submission against a NIST SP 800-53 Rev. 5 template and produces a gap report, with human review of inputs and results before any assessment is released.
+- **AI governance:** covers the AI tools and providers in use, data access and handling, provider terms, approval authority, and controls for AI-enabled workflows and autonomous agents.
+- **Regulatory execution:** rationalizes overlapping standards, regulations, and contractual obligations into one set of control expectations, evidence, and owners.
+
 ## What I Work On
 
 **AI Security and Governance**
@@ -25,7 +33,7 @@ Led the response to dozens of incidents, including state actor and hacktivist at
 
 ## Background
 
-VP and CISO, Reece USA | Enterprise security architecture and governance, State Farm | Senior Agency Information Security Officer, J. Walter Thompson (WPP) | Payment architecture and systems delivery earlier in my career | United States Navy, Naval Intelligence
+CISO and Founder, Riskadvize Cyber | VP and CISO, Reece USA | Enterprise security architecture and governance, State Farm | Senior Agency Information Security Officer, J. Walter Thompson (WPP) | Payment architecture and systems delivery earlier in my career | United States Navy, Naval Intelligence
 
 ## Tools I Have Worked With
 
